@@ -44,7 +44,3 @@ javac *.java
 ```
 
 You can then write a simple `main` class or test harness to create accounts, perform transactions, and query the bank as needed.
-
-## Conclusion
-
-The implementation closely follows the requirements outlined in the assignment PDF. Each class uses the exact names and method signatures specified, ensuring compatibility with automatic tests. The project structure is kept simple, with all classes in the default package for ease of compilation and grading."# marcelbankhw" 
